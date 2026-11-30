@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d41d6e2b1b8e4199ae434d9e49e78169, type: 3}
+  m_Name: Font Fallback Settings Editor
+  m_EditorClassIdentifier: 
+  font: {fileID: 11400000, guid: f38d7b1caf061cf46902ed9a3363ae49, type: 2}
+  localizeFallbacks:
+  - language: English
+    fallbacks:
+    - {fileID: 11400000, guid: 728aba92f1104504db459b38600b39ab, type: 2}
+  - language: Japanese
+    fallbacks:
+    - {fileID: 11400000, guid: 728aba92f1104504db459b38600b39ab, type: 2}
+  - language: Korean
+    fallbacks:
+    - {fileID: 11400000, guid: 3233381f9fbfa6b47ac49de649fad678, type: 2}
+  - language: ChineseSimplified
+    fallbacks:
+    - {fileID: 11400000, guid: 97bd2424c8bf051478d4ca2a0b3fd05f, type: 2}
+  - language: ChineseTraditional
+    fallbacks:
+    - {fileID: 11400000, guid: 3a2eef81550b1164e8311227989bbaf0, type: 2}
