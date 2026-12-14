@@ -104,7 +104,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u9084\u662F\u8981\u660E\u5929\u518D\u4F86\u627E\u554A\uFF0E\uFF0E\uFF0E"
+      - "\u9084\u662F\u8981\u660E\u5929\u518D\u4F86\u627E\u554A\u2026\u2026"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -119,7 +119,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u4E0D\u7BA1\u4E86\uFF0E\uFF0E\uFF0E\u4F86\u90FD\u4F86\u4E86\uFF0E\uFF0E\uFF0E"
+      - "\u4E0D\u7BA1\u4E86\u2026\u2026\u4F86\u90FD\u4F86\u4E86\u2026\u2026"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -134,7 +134,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u55EF\uFF0E\uFF0E\uFF0E\u56DE\u5BB6\u597D\u4E86\u3002"
+      - "\u55EF\u2026\u2026\u56DE\u5BB6\u597D\u4E86\u3002"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -156,7 +156,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u597D\u5566\uFF0E\uFF0E\uFF0E\u5FEB\u9EDE\u627E\u4E00\u627E\u56DE\u5BB6\uFF0E\uFF0E\uFF0E"
+      - "\u597D\u5566\u2026\u2026\u5FEB\u9EDE\u627E\u4E00\u627E\u56DE\u5BB6\u2026\u2026"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -186,7 +186,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u592A\u53EF\u6015\u4E86\uFF0E\uFF0E\uFF0E\u660E\u5929\u518D\u4F86\u627E\uFF0E\uFF0E\uFF0E"
+      - "\u592A\u53EF\u6015\u4E86\u2026\u2026\u660E\u5929\u518D\u4F86\u627E\u2026\u2026"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -216,7 +216,8 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u591C\u6DF1\u4EBA\u975C\uFF0C\u6821\u5712\u88E1\u53EA\u5269\u4E0B\u8D70\u5ECA\u7684\u71C8\u5149\u3002\u6797\u4E88\u5B89\u7368\u81EA\u8D70\u9032\u6559\u5BA4\uFF0C\u5C0B\u627E\u4E0B\u5348\u907A\u5931\u7684\u624B\u6A5F\u3002"
+      - "\u591C\u6DF1\u4EBA\u975C\uFF0C\u6821\u5712\u88E1\u53EA\u5269\u4E0B\u8D70\u5ECA\u7684\u71C8\u5149\u3002\u85E4\u5BAE
+        \u6E4A\u7368\u81EA\u8D70\u9032\u6559\u5BA4\uFF0C\u5C0B\u627E\u4E0B\u5348\u907A\u5931\u7684\u624B\u6A5F\u3002"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -605,7 +606,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u6797\u4E88\u5B89\u8D70\u8FD1\u90A3\u5F35\u591A\u51FA\u4F86\u7684\u6905\u5B50\uFF0C\u767C\u73FE\u684C\u9762\u4E0A\u523B\u8457\u4E00\u500B\u964C\u751F\u7684\u540D\u5B57\u3002"
+      - "\u85E4\u5BAE \u6E4A\u8D70\u8FD1\u90A3\u5F35\u591A\u51FA\u4F86\u7684\u6905\u5B50\uFF0C\u767C\u73FE\u684C\u9762\u4E0A\u523B\u8457\u4E00\u500B\u964C\u751F\u7684\u540D\u5B57\u3002"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -656,7 +657,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Start
     type: 1
-    textLength: 1046
+    textLength: 1040
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4c8bac7be42dbae4c8b7473877a5dd9e, type: 3}
     entityIndexTbl: 
@@ -694,7 +695,7 @@ MonoBehaviour:
       debugIndex: 1
       strings:
       - "\u9ED1_\u534A\u8EAB"
-      - "\u6797\u4E88\u5B89"
+      - "\u85E4\u5BAE \u6E4A"
       - "\u534A\u8EAB"
       - 
       - 
@@ -710,7 +711,7 @@ MonoBehaviour:
       debugIndex: 2
       strings:
       - "\u9ED1_\u7B11"
-      - "\u6797\u4E88\u5B89 "
+      - "\u85E4\u5BAE \u6E4A"
       - "\u7B11"
       - 
       - 
@@ -726,7 +727,7 @@ MonoBehaviour:
       debugIndex: 3
       strings:
       - "\u9ED1_\u6012"
-      - "\u6797\u4E88\u5B89 "
+      - "\u85E4\u5BAE \u6E4A"
       - "\u6012"
       - 
       - 
@@ -742,7 +743,7 @@ MonoBehaviour:
       debugIndex: 4
       strings:
       - "\u9ED1_\u54C0"
-      - "\u6797\u4E88\u5B89 "
+      - "\u85E4\u5BAE \u6E4A"
       - "\u54C0"
       - 
       - 
@@ -758,7 +759,7 @@ MonoBehaviour:
       debugIndex: 5
       strings:
       - "\u9ED1_\u5687"
-      - "\u6797\u4E88\u5B89 "
+      - "\u85E4\u5BAE \u6E4A"
       - "\u5687"
       - 
       - 
@@ -774,7 +775,7 @@ MonoBehaviour:
       debugIndex: 6
       strings:
       - "\u767D_\u534A\u8EAB"
-      - "\u9673\u4EE5\u8FB0"
+      - "\u5FA1\u5F71 \u900F "
       - "\u534A\u8EAB"
       - 
       - 
@@ -790,7 +791,7 @@ MonoBehaviour:
       debugIndex: 7
       strings:
       - "\u767D_\u7B11"
-      - "\u9673\u4EE5\u8FB0 "
+      - "\u5FA1\u5F71 \u900F "
       - "\u7B11"
       - 
       - 
@@ -806,7 +807,7 @@ MonoBehaviour:
       debugIndex: 8
       strings:
       - "\u767D_\u6012"
-      - "\u9673\u4EE5\u8FB0 "
+      - "\u5FA1\u5F71 \u900F "
       - "\u6012"
       - 
       - 
@@ -822,7 +823,7 @@ MonoBehaviour:
       debugIndex: 9
       strings:
       - "\u767D_\u54C0"
-      - "\u9673\u4EE5\u8FB0 "
+      - "\u5FA1\u5F71 \u900F "
       - "\u54C0"
       - 
       - 
@@ -838,7 +839,7 @@ MonoBehaviour:
       debugIndex: 10
       strings:
       - "\u767D_\u5687"
-      - "\u9673\u4EE5\u8FB0 "
+      - "\u5FA1\u5F71 \u900F "
       - "\u5687"
       - 
       - 
@@ -852,7 +853,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Character
     type: 1
-    textLength: 340
+    textLength: 347
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4c8bac7be42dbae4c8b7473877a5dd9e, type: 3}
   - rows:
@@ -923,9 +924,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u7B2C\u56DB\u5E55"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7B2C\u56DB\u5E55.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u7B2C\u4E94\u5E55"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u7B2C\u4E94\u5E55.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Texture
     type: 1
-    textLength: 148
+    textLength: 172
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4c8bac7be42dbae4c8b7473877a5dd9e, type: 3}
   - rows:
@@ -1418,7 +1449,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u9084\u662F\u8981\u660E\u5929\u518D\u4F86\u627E\u554A\uFF0E\uFF0E\uFF0E"
+      - "\u9084\u662F\u8981\u660E\u5929\u518D\u4F86\u627E\u554A\u2026\u2026"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1433,7 +1464,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u4E0D\u7BA1\u4E86\uFF0E\uFF0E\uFF0E\u4F86\u90FD\u4F86\u4E86\uFF0E\uFF0E\uFF0E"
+      - "\u4E0D\u7BA1\u4E86\u2026\u2026\u4F86\u90FD\u4F86\u4E86\u2026\u2026"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1448,7 +1479,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u55EF\uFF0E\uFF0E\uFF0E\u56DE\u5BB6\u597D\u4E86\u3002"
+      - "\u55EF\u2026\u2026\u56DE\u5BB6\u597D\u4E86\u3002"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1470,7 +1501,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u597D\u5566\uFF0E\uFF0E\uFF0E\u5FEB\u9EDE\u627E\u4E00\u627E\u56DE\u5BB6\uFF0E\uFF0E\uFF0E"
+      - "\u597D\u5566\u2026\u2026\u5FEB\u9EDE\u627E\u4E00\u627E\u56DE\u5BB6\u2026\u2026"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1500,7 +1531,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u592A\u53EF\u6015\u4E86\uFF0E\uFF0E\uFF0E\u660E\u5929\u518D\u4F86\u627E\uFF0E\uFF0E\uFF0E"
+      - "\u592A\u53EF\u6015\u4E86\u2026\u2026\u660E\u5929\u518D\u4F86\u627E\u2026\u2026"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1542,7 +1573,8 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u591C\u6DF1\u4EBA\u975C\uFF0C\u6821\u5712\u88E1\u53EA\u5269\u4E0B\u8D70\u5ECA\u7684\u71C8\u5149\u3002\u6797\u4E88\u5B89\u7368\u81EA\u8D70\u9032\u6559\u5BA4\uFF0C\u5C0B\u627E\u4E0B\u5348\u907A\u5931\u7684\u624B\u6A5F\u3002"
+      - "\u591C\u6DF1\u4EBA\u975C\uFF0C\u6821\u5712\u88E1\u53EA\u5269\u4E0B\u8D70\u5ECA\u7684\u71C8\u5149\u3002\u85E4\u5BAE
+        \u6E4A\u7368\u81EA\u8D70\u9032\u6559\u5BA4\uFF0C\u5C0B\u627E\u4E0B\u5348\u907A\u5931\u7684\u624B\u6A5F\u3002"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1937,7 +1969,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u6797\u4E88\u5B89\u8D70\u8FD1\u90A3\u5F35\u591A\u51FA\u4F86\u7684\u6905\u5B50\uFF0C\u767C\u73FE\u684C\u9762\u4E0A\u523B\u8457\u4E00\u500B\u964C\u751F\u7684\u540D\u5B57\u3002"
+      - "\u85E4\u5BAE \u6E4A\u8D70\u8FD1\u90A3\u5F35\u591A\u51FA\u4F86\u7684\u6905\u5B50\uFF0C\u767C\u73FE\u684C\u9762\u4E0A\u523B\u8457\u4E00\u500B\u964C\u751F\u7684\u540D\u5B57\u3002"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -2572,6 +2604,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Start
     type: 1
-    textLength: 1046
+    textLength: 1040
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4c8bac7be42dbae4c8b7473877a5dd9e, type: 3}
