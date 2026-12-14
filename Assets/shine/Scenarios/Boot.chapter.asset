@@ -522,9 +522,59 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - bgm0&5
+      - bgm0&5
+      - Bgm
+      - "\u9996\u9801&\u7B2C\u4E94\u5E55.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - bgm1
+      - bgm1
+      - Bgm
+      - "\u7B2C\u4E00\u5E55.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - bgm2
+      - bgm2
+      - Bgm
+      - "\u7B2C\u4E8C\u5E55.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - bgm3
+      - bgm3
+      - Bgm
+      - "\u7B2C\u4E09\u5E55.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - bgm4
+      - bgm4
+      - Bgm
+      - "\u7B2C\u56DB\u5E55.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 134
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 4c8bac7be42dbae4c8b7473877a5dd9e, type: 3}
   - rows:
